@@ -4,7 +4,7 @@
 
 OpenBox is an early hybrid virtualization dashboard: a local web interface backed by Python and QEMU. It creates QCOW2 virtual disks, boots x86-64 guest operating systems, stores user test files in a separate vault, and manages disk snapshots.
 
-> **Status: 0.4.0-alpha.** This is an initial development build, not a polished or security-certified product.
+> **Status: 0.8.0-alpha.** This is an initial development build, not a polished or security-certified product.
 
 ## Current features
 
