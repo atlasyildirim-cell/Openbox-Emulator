@@ -1,0 +1,42 @@
+OPENBOX PUBLIC LICENSE (OBPL)
+Version 1.0 — December 2026
+
+Copyright (c) 2026 OpenBox Emulator Project
+
+1. GRANT OF RIGHTS
+
+Permission is hereby granted to any person to use, study, modify and distribute this software, subject to the terms of this license.
+
+2. MODIFICATION
+
+Users may modify the source code and create derivative versions of OpenBox Emulator.
+
+3. REDISTRIBUTION
+
+Redistribution of original or modified versions is permitted, provided that this license and copyright notice remain included.
+
+4. ATTRIBUTION
+
+Redistributors must clearly acknowledge the original OpenBox Emulator project.
+
+5. COMMERCIAL USE
+
+Commercial use, sale and distribution of this software are permitted, provided that the attribution and license requirements are respected.
+
+6. THIRD-PARTY COMPONENTS
+
+Third-party software, libraries and dependencies remain subject to their respective licenses.
+
+7. NO WARRANTY
+
+THIS SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR IMPLIED.
+
+8. LIMITATION OF LIABILITY
+
+The authors and contributors shall not be liable for damages arising from the use or inability to use this software.
+
+9. LICENSE TERMINATION
+
+Violation of the terms of this license terminates the permissions granted under this license until compliance is restored.
+
+END OF LICENSE
